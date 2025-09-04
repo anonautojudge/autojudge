@@ -1,0 +1,8 @@
+jupyter
+torch
+scikit-learn
+transformers
+termcolor
+pandas
+wandb
+together
